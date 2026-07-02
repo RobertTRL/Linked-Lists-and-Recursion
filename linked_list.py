@@ -117,4 +117,9 @@ class LinkedList:
         - Traverse from 'head' and collect each node's data.
         - Format output as 'val -> val -> val -> None' or similar.
         """
-        pass
+        current = self.head
+        result = []
+        while current:
+            result.append(str(current.data))
+            current = current.next
+        print(" -> ".join(result) + " -> None" if result else "None")
